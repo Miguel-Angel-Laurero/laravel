@@ -1,0 +1,86 @@
+        body{font-family:system-ui,Arial;margin:0;background:#f6f7fb}
+        .container{max-width:900px;margin:40px auto;padding:0 16px}
+        .card{background:#fff;border-radius:12px;padding:16px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+        a{text-decoration:none}
+        a:hover{text-decoration:underline}
+        table{width:100%;border-collapse:collapse}
+        th,td{padding:10px;border-bottom:1px solid #eee;text-align:left}
+        input,textarea{width:100%;padding:10px;border:1px solid #ddd;border-radius:10px}
+        label{display:block;margin:10px 0 6px}
+        .row{display:flex;gap:10px;flex-wrap:wrap}
+        .btn{padding:8px 12px;border:1px solid #ddd;border-radius:10px;background:#fff;cursor:pointer}
+        .btn-primary{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+        .btn-logout{background:#6b7280;color:#fff;border-color:#6b7280}
+        .btn-danger{background:#dc2626;color:#fff;border-color:#dc2626}
+        .alert{padding:10px 12px;border-radius:10px;background:#dcfce7;color:#166534;margin-bottom:12px}
+        .error{color:#b91c1c;font-size:13px}        
+        /* ===== GRID DE CARDS ===== */
+.tasks-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap:20px;
+    margin-top:16px;
+}
+
+/* ===== CARD ===== */
+.task-card{
+    background:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 8px 24px rgba(0,0,0,.06);
+    display:flex;
+    flex-direction:column;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.task-card:hover{
+    transform: translateY(-2px);
+    box-shadow:0 14px 34px rgba(0,0,0,.10);
+}
+
+/* ===== IMAGEN ===== */
+.task-card-media{
+    width:100%;
+    height:170px;
+    background:#f3f4f6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.task-card-media img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* Placeholder si no hay imagen */
+.task-card-placeholder{
+    color:#6b7280;
+    font-size:14px;
+}
+
+/* ===== CONTENIDO ===== */
+.task-card-body{
+    padding:14px 14px 16px;
+}
+
+.task-card-title{
+    margin:0 0 8px 0;
+    font-size:16px;
+    font-weight:700;
+    color:#111827;
+}
+
+.task-card-desc{
+    margin:0;
+    font-size:14px;
+    line-height:1.4;
+    color:#374151;
+    display:-webkit-box;
+    -webkit-line-clamp:3;   /* máximo 3 líneas */
+    -webkit-box-orient: vertical;
+    overflow:hidden;
+}
